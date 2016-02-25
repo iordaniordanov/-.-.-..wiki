@@ -1,1 +1,1 @@
-Добре дошли в пробното уики.
+Добре дошли в пробното уики, за проекта по [Ав. биз и к. техн.](https://www.coursesites.com/webapps/portal/frameset.jsp?tab_tab_group_id=&url=%2Fwebapps%2Fblackboard%2Fexecute%2Flauncher%3Ftype%3DCourse%26id%3D_408092_1%26url%3D)
